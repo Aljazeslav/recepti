@@ -1,20 +1,15 @@
-import { NavLink, Outlet } from "react-router";
+import { Outlet } from "react-router";
+import Glava from "../components/Glava";
+import Noga from "../components/Noga";
 
 export default function Layout() {
   return (
     <>
-      <header>
-        <nav>
-          <NavLink to="/">Domov</NavLink>
-          <NavLink to="/recepti">Recepti</NavLink>
-          <NavLink to="/dodaj">Dodaj recept</NavLink>
-          <NavLink to="/prijava">Prijava</NavLink>
-        </nav>
-      </header>
-      <main>
+      <Glava />
+      <main className="vsebina">
         <Outlet />
       </main>
-      <footer>Zbirka receptov</footer>
+      <Noga />
     </>
   );
 }
