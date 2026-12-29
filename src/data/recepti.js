@@ -1,14 +1,3 @@
-import palacinke from "../assets/palacinke.jpg";
-import brownie from "../assets/brownie.jpg";
-import spageti from "../assets/spageti.jpg";
-import rizota from "../assets/rizota.jpg";
-import paradiznikova from "../assets/paradiznikova.jpg";
-import bucna from "../assets/bucna.jpg";
-import grska from "../assets/grska.jpg";
-import testeninska from "../assets/testeninska.jpg";
-import omleta from "../assets/omleta.jpg";
-import kasa from "../assets/kasa.jpg";
-
 export const kategorije = ["Zajtrk", "Glavne jedi", "Juhe", "Solate", "Sladice"];
 
 const recepti = [
@@ -21,7 +10,7 @@ const recepti = [
     sestavine: ["2 jajci", "250 g moke", "500 ml mleka", "ščepec soli", "olje za peko"],
     postopek:
       "Jajca, moko, mleko in sol zmešaj v gladko testo. Na vroči, rahlo naoljeni ponvi speci tanke palačinke in jih nadevaj po želji.",
-    slika: palacinke,
+    slika: null,
   },
   {
     id: 2,
@@ -32,7 +21,7 @@ const recepti = [
     sestavine: ["400 g špagetov", "300 g mletega mesa", "1 čebula", "1 strok česna", "400 g paradižnikove omake"],
     postopek:
       "Na olju prepraži sesekljano čebulo in česen, dodaj meso in ga popeci. Prilij paradižnikovo omako, začini in kuhaj 20 minut. Postrezi s kuhanimi špageti.",
-    slika: spageti,
+    slika: null,
   },
   {
     id: 3,
@@ -43,7 +32,7 @@ const recepti = [
     sestavine: ["800 g paradižnika iz pločevinke", "1 čebula", "2 stroka česna", "500 ml jušne osnove", "sveža bazilika"],
     postopek:
       "Na olju prepraži čebulo in česen, dodaj paradižnik in jušno osnovo. Kuhaj 20 minut, nato juho zmiksaj, začini in okrasi z baziliko.",
-    slika: paradiznikova,
+    slika: null,
   },
   {
     id: 4,
@@ -54,7 +43,7 @@ const recepti = [
     sestavine: ["1 buča hokaido", "1 čebula", "1 krompir", "750 ml jušne osnove", "100 ml sladke smetane"],
     postopek:
       "Bučo in krompir nareži na kocke. Na olju prepraži čebulo, dodaj zelenjavo in jušno osnovo ter kuhaj 25 minut. Juho zmiksaj in vmešaj smetano.",
-    slika: bucna,
+    slika: null,
   },
   {
     id: 5,
@@ -65,7 +54,7 @@ const recepti = [
     sestavine: ["2 paradižnika", "1 kumara", "1 rdeča čebula", "150 g fete", "pest oliv", "olivno olje"],
     postopek:
       "Zelenjavo nareži na večje kose in jo daj v skledo. Dodaj olive in na kocke narezano feto, pokapaj z olivnim oljem in posoli.",
-    slika: grska,
+    slika: null,
   },
   {
     id: 6,
@@ -76,7 +65,7 @@ const recepti = [
     sestavine: ["250 g testenin", "1 paprika", "150 g koruze", "100 g sira", "2 žlici majoneze"],
     postopek:
       "Testenine skuhaj in ohladi. Dodaj narezano papriko, koruzo in sir na kocke, vmešaj majonezo ter začini.",
-    slika: testeninska,
+    slika: null,
   },
   {
     id: 7,
@@ -87,7 +76,7 @@ const recepti = [
     sestavine: ["300 g riža za rižoto", "300 g gob", "1 čebula", "1 l jušne osnove", "50 g parmezana"],
     postopek:
       "Na olju prepraži čebulo in gobe, dodaj riž in ga na kratko popraži. Postopoma prilivaj vročo jušno osnovo in mešaj, dokler riž ni mehak. Na koncu vmešaj parmezan.",
-    slika: rizota,
+    slika: null,
   },
   {
     id: 8,
@@ -98,7 +87,7 @@ const recepti = [
     sestavine: ["3 jajca", "½ paprike", "pest špinače", "30 g sira", "sol in poper"],
     postopek:
       "Jajca razžvrkljaj in začini. Na ponvi na hitro popraži zelenjavo, prelij jo z jajci in peci na zmernem ognju. Potresi s sirom in omleto prepogni.",
-    slika: omleta,
+    slika: null,
   },
   {
     id: 9,
@@ -109,7 +98,7 @@ const recepti = [
     sestavine: ["60 g ovsenih kosmičev", "250 ml mleka", "1 banana", "pest jagodičevja", "1 žlička medu"],
     postopek:
       "Kosmiče kuhaj v mleku približno 5 minut in pri tem mešaj. Kašo prelij v skledo ter dodaj narezano banano, jagodičevje in med.",
-    slika: kasa,
+    slika: null,
   },
   {
     id: 10,
@@ -120,7 +109,7 @@ const recepti = [
     sestavine: ["200 g temne čokolade", "150 g masla", "200 g sladkorja", "3 jajca", "100 g moke"],
     postopek:
       "Čokolado in maslo stopi. Vmešaj sladkor in jajca, nato še moko. Maso vlij v pekač in peci 25 minut pri 180 °C.",
-    slika: brownie,
+    slika: null,
   },
 ];
 
