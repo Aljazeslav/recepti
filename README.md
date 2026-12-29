@@ -1,16 +1,69 @@
-# React + Vite
+# Zbirka receptov
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Spletna aplikacija za zbiranje, iskanje in deljenje preprostih receptov. Uporabnik lahko brska po receptih, jih filtrira po kategoriji, si ogleda podrobnosti posameznega recepta in doda svojega.
 
-Currently, two official plugins are available:
+Projekt je trenutno v fazi izdelave uporabniškega vmesnika (frontend). Podatki so testni in še niso povezani z bazo.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Ciljni uporabniki
 
-## React Compiler
+- dijaki in študenti, ki iščejo hitre in poceni recepte,
+- začetniki v kuhinji,
+- vsi, ki želijo svoje recepte shraniti na enem mestu in jih deliti z drugimi.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Načrtovane funkcionalnosti
 
-## Expanding the ESLint configuration
+- pregled vseh receptov v obliki kartic,
+- iskanje receptov po nazivu in filtriranje po kategoriji,
+- prikaz podrobnosti recepta (sestavine, postopek, čas priprave),
+- dodajanje in urejanje receptov,
+- registracija in prijava uporabnikov,
+- shranjevanje podatkov v bazo (v nadaljevanju).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Strani
+
+| Pot | Stran |
+|---|---|
+| `/` | Domača stran z izbranimi recepti |
+| `/recepti` | Seznam receptov z iskanjem in filtrom |
+| `/recepti/:id` | Podrobnosti posameznega recepta |
+| `/dodaj` | Obrazec za dodajanje oziroma urejanje recepta |
+| `/prijava` | Prijava |
+| `/registracija` | Registracija |
+| `*` | Stran 404 za neobstoječe naslove |
+
+## Tehnologije
+
+- [React](https://react.dev) in [Vite](https://vite.dev)
+- [React Router](https://reactrouter.com) za usmerjanje
+- CSS s spremenljivkami, pristop mobile-first
+
+## Struktura projekta
+
+```
+src/
+├── assets/       slike in ikone
+├── components/   ponovno uporabne komponente
+├── data/         testni podatki
+├── layouts/      skupna postavitev (glava, noga)
+└── pages/        strani aplikacije
+```
+
+## Namestitev in zagon
+
+Potrebuješ nameščen [Node.js](https://nodejs.org) (različica LTS).
+
+```bash
+git clone https://github.com/Aljazeslav/recepti.git
+cd recepti
+npm install
+npm run dev
+```
+
+Aplikacija se odpre na naslovu `http://localhost:5173`.
+
+Drugi ukazi:
+
+```bash
+npm run lint    # preveri kodo
+npm run build   # izdela produkcijsko različico v mapo dist
+```

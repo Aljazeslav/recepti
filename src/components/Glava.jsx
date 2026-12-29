@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Link, NavLink } from "react-router";
+import logotip from "../assets/logotip.svg";
 
 const povezave = [
   { pot: "/", besedilo: "Domov" },
@@ -15,6 +16,7 @@ export default function Glava() {
     <header className="glava">
       <div className="glava-vsebina">
         <Link to="/" className="logotip" onClick={() => setOdprt(false)}>
+          <img src={logotip} alt="" width="32" height="32" />
           Zbirka receptov
         </Link>
 

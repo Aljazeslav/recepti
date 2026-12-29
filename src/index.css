@@ -99,6 +99,9 @@ a:hover {
 }
 
 .logotip {
+  display: flex;
+  align-items: center;
+  gap: var(--razmik-s);
   font-family: var(--pisava-naslovi);
   font-size: 1.25rem;
   font-weight: 700;
@@ -350,8 +353,42 @@ a:hover {
   transform: scale(0.98);
 }
 
+/* ===== Iskalnik ===== */
+.iskalnik {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--razmik-m);
+  margin-bottom: var(--razmik-l);
+}
+
+/* ===== Domača stran in stran 404 ===== */
+.uvod {
+  text-align: center;
+  padding: var(--razmik-l) 0 var(--razmik-xl);
+}
+
+.uvod p {
+  max-width: 600px;
+  margin: 0 auto var(--razmik-l);
+  color: var(--barva-sivo);
+}
+
+/* Povezava, ki je videti kot gumb */
+a.gumb {
+  display: inline-block;
+  text-decoration: none;
+}
+
+a.gumb-primarni:hover {
+  color: #fff;
+}
+
 /* ===== Tablica: od 768 px ===== */
 @media (min-width: 768px) {
+  .iskalnik {
+    grid-template-columns: 2fr 1fr;
+  }
+
   h1 {
     font-size: 2.25rem;
   }
@@ -384,6 +421,22 @@ a:hover {
   .mreza {
     grid-template-columns: repeat(3, 1fr);
   }
+}
+
+/* ===== Nadomestna slika ===== */
+.slika-nadomestna {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  background: var(--barva-znacka);
+  font-size: 3rem;
+}
+
+.podrobnosti .slika-nadomestna {
+  aspect-ratio: 16 / 9;
+  margin: var(--razmik-m) 0;
+  border-radius: var(--zaobljenost);
 }
 
 /* Uporabniki, ki imajo v sistemu izklopljene animacije */
