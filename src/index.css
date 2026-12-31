@@ -324,41 +324,21 @@ a:hover {
   font: inherit;
   font-weight: 600;
   padding: var(--razmik-s) var(--razmik-l);
+  background: var(--barva-primarna);
+  color: #fff;
   border: 2px solid var(--barva-primarna);
   border-radius: var(--zaobljenost-mala);
   cursor: pointer;
   transition: background-color var(--prehod), border-color var(--prehod), transform var(--prehod);
 }
 
-.gumb-primarni {
-  background: var(--barva-primarna);
-  color: #fff;
-}
-
-.gumb-primarni:hover {
+.gumb:hover {
   background: var(--barva-primarna-temna);
   border-color: var(--barva-primarna-temna);
 }
 
-.gumb-sekundarni {
-  background: transparent;
-  color: var(--barva-primarna);
-}
-
-.gumb-sekundarni:hover {
-  background: var(--barva-znacka);
-}
-
 .gumb:active {
   transform: scale(0.98);
-}
-
-/* ===== Iskalnik ===== */
-.iskalnik {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--razmik-m);
-  margin-bottom: var(--razmik-l);
 }
 
 /* ===== Domača stran in stran 404 ===== */
@@ -379,7 +359,7 @@ a.gumb {
   text-decoration: none;
 }
 
-a.gumb-primarni:hover {
+a.gumb:hover {
   color: #fff;
 }
 

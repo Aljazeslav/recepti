@@ -1,6 +1,6 @@
-export default function Gumb({ children, tip = "button", razlicica = "primarni", onClick }) {
+export default function Gumb({ children, tip = "button" }) {
   return (
-    <button type={tip} className={`gumb gumb-${razlicica}`} onClick={onClick}>
+    <button type={tip} className="gumb">
       {children}
     </button>
   );
